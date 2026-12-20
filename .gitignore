@@ -1,0 +1,5 @@
+.build/
+.codecs/
+*.wav
+.DS_Store
+DerivedData/
